@@ -1,0 +1,22 @@
+div{
+    background-color: red;
+    margin-bottom: 20px;
+    /* display: inline; */
+    display: block;
+    width: 300px;
+    height: 100px;
+    
+}
+.div1{
+    /* display: none; */
+    visibility: hidden;
+}
+span{
+    background-color: blue;
+    margin-bottom: 20px;
+    /* display: block; */
+    /* display: inline; */
+    display: inline-block;
+    width: 300px;
+    height: 100px;
+}
