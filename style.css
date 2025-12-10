@@ -1,0 +1,19 @@
+*{
+
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body{
+    background-color: black;
+    color: white
+}
+div{
+    width: 100px;
+    height: 100px;
+    background: red;
+    transition: width 3s
+}
+div:hover{
+    width: 300px;
+    background-color: blueviolet;
+}
