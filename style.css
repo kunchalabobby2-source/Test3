@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 *{
 
     text-align: center;
@@ -16,4 +17,27 @@ div{
 div:hover{
     width: 300px;
     background-color: blueviolet;
+=======
+div{
+    background-color: red;
+    margin-bottom: 20px;
+    /* display: inline; */
+    display: block;
+    width: 300px;
+    height: 100px;
+    
+}
+.div1{
+    /* display: none; */
+    visibility: hidden;
+}
+span{
+    background-color: blue;
+    margin-bottom: 20px;
+    /* display: block; */
+    /* display: inline; */
+    display: inline-block;
+    width: 300px;
+    height: 100px;
+>>>>>>> 6a80e1c09c794ff1d99e2f34132b74ea789f89d1
 }
